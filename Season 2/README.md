@@ -79,7 +79,7 @@ What’s inside?
 
 ### Chapter 12: Digital Wallet
 
-- Presenter: Chris Ohk [[Summary]](./01%20-%20Summary/261205%20-%20System%20Design%20Interview%20–%20An%20Insider's%20Guide,%20Volume%202,%20Chapter%2012.pdf)
+- Presenter: Chris Ohk [[Summary]](./01%20-%20Summary/261205%20-%20System%20Design%20Interview%20–%20An%20Insider's%20Guide,%20Volume%202,%20Chapter%2012.pdf) [[Discussion]](./02%20-%20Discussion/261205%20-%20System%20Design%20Interview%20–%20An%20Insider's%20Guide,%20Volume%202,%20Chapter%2012.md)
 
 ### Chapter 13: Stock Exchange
 
