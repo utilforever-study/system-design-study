@@ -83,4 +83,4 @@ What’s inside?
 
 ### Chapter 13: Stock Exchange
 
-- Presenter: Seonghyun [[Summary]](./01%20-%20Summary/261219%20-%20System%20Design%20Interview%20–%20An%20Insider's%20Guide,%20Volume%202,%20Chapter%2013.pdf)
+- Presenter: Seonghyun [[Summary]](./01%20-%20Summary/261219%20-%20System%20Design%20Interview%20–%20An%20Insider's%20Guide,%20Volume%202,%20Chapter%2013.pdf) [[Discussion]](./02%20-%20Discussion/261219%20-%20System%20Design%20Interview%20–%20An%20Insider's%20Guide,%20Volume%202,%20Chapter%2013.md)
